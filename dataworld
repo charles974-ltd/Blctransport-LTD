@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "prenom": "Alice",
+    "nom": "Martin",
+    "email": "alice@email.com",
+    "age": 28,
+    "est_client_actif": true,
+    "achats_recents": ["Livre", "Sac"]
+  },
+  {
+    "id": 2,
+    "prenom": "Bob",
+    "nom": "Dupont",
+    "email": "bob@email.com",
+    "age": 34,
+    "est_client_actif": false,
+    "achats_recents": []
+  }
+]
